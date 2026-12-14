@@ -1,6 +1,11 @@
-# Interview Preparation
+# Interview Preparation Skills
 
-一个模块化的求职与面试准备 Skill，帮助求职者从企业研究、岗位评估到面试练习和复盘。它不只是面试题库：会结合可验证的公开信息与用户提供的真实经历，给出有依据、可执行的建议。
+面向不同准备节奏的模块化求职与面试准备 Skills，帮助求职者从企业研究、岗位评估到面试练习和复盘。它们不只是面试题库：会结合可验证的公开信息与用户提供的真实经历，给出有依据、可执行的建议。
+
+## Skills
+
+- **[Interview Preparation](interview-preparation/SKILL.md)**：覆盖企业调查、JD 分析、HR 沟通、不同层级面试、模拟面试和复盘的通用助手。
+- **[Interview Preparation — Detailed](interview-preparation-skill-detailed/SKILL.md)**：针对面试前 1–2 天冲刺，重点拆 JD、准备自我介绍与简历深挖、研究公司与行业、练习 Why company/role/me 及岗位 case。
 
 ## 功能
 
@@ -35,17 +40,13 @@
 ## 目录结构
 
 ```text
-interview-preparation/
-├── SKILL.md
-└── references/
-    ├── company-intelligence.md
-    ├── jd-analysis.md
-    ├── pre-interview-preparation.md
-    ├── hr-communication.md
-    ├── hiring-manager-interview.md
-    ├── executive-interview.md
-    ├── mock-interview.md
-    └── interview-debrief.md
+.
+├── interview-preparation/
+│   ├── SKILL.md
+│   └── references/
+└── interview-preparation-skill-detailed/
+    ├── SKILL.md
+    └── references/
 ```
 
-主入口见 [`interview-preparation/SKILL.md`](interview-preparation/SKILL.md)；详细方法按需分布在各参考文件中。
+每个 Skill 都可单独安装。主入口只负责触发和模块路由；详细方法按需分布在对应的 `references/` 文件中。
